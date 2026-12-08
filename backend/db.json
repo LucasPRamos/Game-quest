@@ -1,0 +1,29 @@
+{
+  "conquistas": [
+    {
+      "id": "1",
+      "titulo": "No Hit no Chefe",
+      "jogo": "Hades",
+      "plataforma": "Steam",
+      "descricao": "Derrotar o chefe final sem tomar dano.",
+      "concluida": false
+    },
+    {
+      "id": "2",
+      "titulo": "Furtivo Extremo",
+      "jogo": "Alan Wake 2",
+      "plataforma": "Epic",
+      "descricao": "Passar um capítulo sem combate direto.",
+      "concluida": false
+    },
+    {
+      "titulo": "O melhor",
+      "jogo": "honor of kings",
+      "plataforma": "Geral",
+      "descricao": "ganhe uma partida sem ser eliminado",
+      "concluida": false,
+      "id": "Bf8JKIFVSEc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
